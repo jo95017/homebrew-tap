@@ -7,6 +7,17 @@ cask "typstcot" do
   desc "Plain-text editor with Typst support, an unofficial fork of CotEditor"
   homepage "https://github.com/jo95017/TypstCot"
 
+  livecheck do
+    url :url
+    regex(/^v(\d+(?:\.\d+)+)-typst\.(\d+)$/i)
+    strategy :github_latest do |json, regex|
+      match = json["tag_name"]&.match(regex)
+      next if match.blank?
+
+      "#{match[1]},#{match[2]}"
+    end
+  end
+
   depends_on macos: :tahoe
 
   app "TypstCot/TypstCot.app"
