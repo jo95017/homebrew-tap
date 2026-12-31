@@ -1,6 +1,6 @@
 cask "typstcot" do
-  version "7.2.1,1"
-  sha256 "6a7eed0edad4cbef693a643f4820ef8ad53884c7530247770299a4557e18add9"
+  version "7.2.1,2"
+  sha256 "c1973ae94ae5a869937737dc4d8a3c28aad3cd5b1d40082b25c34150dc02eae4"
 
   url "https://github.com/jo95017/TypstCot/releases/download/v#{version.csv.first}-typst.#{version.csv.second}/TypstCot-#{version.csv.first}.zip"
   name "TypstCot"
